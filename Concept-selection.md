@@ -26,3 +26,4 @@ The five concepts are
 |Design No.|Objective|Score Allocated|Justification for the Score|
 |----------|---------|---------------|---------------------------|
 |1|Mechanism Efficiency|+9|Uses a gear-driven system powered by a DC motor, ensuring precise and controlled movement along the rope. The linkage system ensures smooth operation|
+||Stability and Safety|+8|The design incorporates support bars to maintain balance and reduce the risk of slipping off the rope|
