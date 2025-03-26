@@ -51,7 +51,6 @@
 - Weight-bearing capacity
 - Maximum rope angle tolerance
 - Battery life/endurance
-- Operational temperature range
 
 ## Key Design Challenges
 
@@ -59,7 +58,6 @@
 - Energy efficiency
 - Adaptability to varied rope conditions
 - Minimal weight without compromising strength
-- Complex terrain navigation
 
 ## Recommended Development Approach
 
