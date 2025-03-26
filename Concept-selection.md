@@ -50,3 +50,6 @@ The five concepts are
 ||Power Consumption|0|Uses DC motors, which provide good efficiency but may require additional control mechanisms|
 ||Portability|-6|Slightly bulky design, requiring careful handling|
 ||Use of Standard Parts|0|Utilizes DC motors, pulleys, and wheels, making it easier to manufacture but requiring more components|
+
+## Task 4- Selected Design 
+https://drive.google.com/drive/folders/1YjIQNs0t-uSjR59P20IYjo80_O-fKdfP?usp=share_link
