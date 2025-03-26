@@ -11,3 +11,6 @@
 |8|obstacle detection|IR sensors|
 |9|fall prevention|gimble|
 |10|Entertainment and performance|performing tight rope walking tricks|
+
+# 2. Function Tree
+https://icebreakingactivity.my.canva.site/
