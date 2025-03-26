@@ -4,6 +4,7 @@
  - Mechanical grippers with high-friction materials 
  - Adaptive grip technology that can handle different rope diameters and materials
  - Ability to maintain consistent grip during movement 
+
 2.⁠ ⁠*Locomotion Methods*
    - Sequential gripping (alternating grip points)
    - Rotary wheel-based climbing
