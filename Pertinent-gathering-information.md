@@ -10,3 +10,10 @@
    - Rotary wheel-based climbing
    - Biomimetic designs inspired by climbing animals
    - Potential for multiple locomotion strategies depending on rope characteristic
+
+## Environmental Considerations 
+
+•⁠  ⁠Rope material variations
+•⁠  ⁠Rope diameter range
+•⁠  ⁠Rope surface conditions 
+•⁠  ⁠Potential climbing angles 
