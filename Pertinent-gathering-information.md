@@ -25,3 +25,18 @@
 - High-torque actuators
 - Compact form factor
 - Modular design for adaptability
+
+## Sensor and control systems
+
+1.Sensing Technologies
+- Ultraviolet sensor
+- IR sensors
+- Gyroscope
+
+2.⁠ ⁠*Control Algorithms*
+- Real-time grip optimization
+- Dynamic stability maintenance
+- Adaptive climbing strategies
+
+
+
