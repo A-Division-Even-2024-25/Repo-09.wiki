@@ -27,4 +27,26 @@ The five concepts are
 |----------|---------|---------------|---------------------------|
 |1|Mechanism Efficiency|+9|Uses a gear-driven system powered by a DC motor, ensuring precise and controlled movement along the rope. The linkage system ensures smooth operation|
 ||Stability and Safety|+8|The design incorporates support bars to maintain balance and reduce the risk of slipping off the rope|
-||
+||Power Consumption|-7|The DC motor and multiple gears slightly increase power consumption compared to simpler pulley-based systems|
+||Portability|+6|Compact and lightweight design, making it easier to transport and deploy in different environments|
+||Use of Standard Parts|+5|Designed with common mechanical components such as gears, nuts, shafts, and support bars, reducing manufacturing complexity|
+|2|Mechanism Efficiency|datum||
+||Stability and Safety|datum||
+||Power Consumption|datum||
+||Portability|datum||
+||Use of Standard Parts|datum||
+|3|Mechanism Efficiency|-9|Uses a DC motor with a linkage mechanism, offering a simple yet effective way of moving on the rope|
+||Stability and Safety|-8|Pulley-based system ensures smooth movement but may lack strong gripping force for stability|
+||Power Consumption|0|Efficient motor usage but requires precise balancing to avoid unnecessary energy waste|
+||Portability|+6|Lightweight design but requires proper rope tensioning for optimal performance|
+||Use of Standard Parts|0|Utilizes pulleys and linkages, which are commonly available but require careful assembly|
+|4|Mechanism Efficiency|+9|Uses servo motors and leg-like actuators, mimicking a walking motion for better adaptability|
+||Stability and Safety|-8|More adaptable to different types of ropes but requires precise balancing algorithms|
+||Power Consumption|-7|Servo motors consume more power, making it less efficient compared to gear-driven systems|
+||Portability|-6|The design is more complex and heavier due to additional components|
+||Use of Standard Parts|-5|Uses servo motors and linkages, making it modular but increasing maintenance complexity|
+|5|Mechanism Efficiency|+9|Uses a pulley-driven system with multiple wheels, ensuring continuous movement|
+||Stability and Safety|+8|Stable due to multiple contact points but less adaptable to rope variations|
+||Power Consumption|0|Uses DC motors, which provide good efficiency but may require additional control mechanisms|
+||Portability|-6|Slightly bulky design, requiring careful handling|
+||Use of Standard Parts|0|Utilizes DC motors, pulleys, and wheels, making it easier to manufacture but requiring more components|
