@@ -1,4 +1,4 @@
-#List of functions 
+# List of functions 
 |Sl.no|functions from user perspective|functions from designers perspective|
 |-----|-------------------------------|------------------------------------|
 |1|walk on rope|wheel or arm|
