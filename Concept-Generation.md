@@ -23,3 +23,12 @@ https://icebreakingactivity.my.canva.site/
 |3|Climbing|Leg based|Magnetic wheel|
 |4|Control system|ESP32|Raspberry pi|Arduino UNO|
 |5|Power source|Li-ion battery|Solar power|Electromagnetic induction|Hybrid|
+
+# 4. Generated concepts
+| Serial No. | Subfunctions          | Concept 1               | Concept 2                  | Concept 3               | Concept 4                       |
+|------------|----------------------|------------------------|---------------------------|------------------------|--------------------------------|
+| 1          | Stability and balance | Suspension and stability | Weight distribution        | Gripper mechanism       | Adaptive control algorithms   |
+| 2          | Gripping the rope     | Wheels                  | Vacuum suction machine    | Rubber coated friction pads |                                |
+| 3          | Climbing mechanism    | Magnetic wheel          | Leg based mechanisms      |                          |                                |
+| 4          | Control System        | ESP 32                  | Raspberry Pi              | Arduino UNO Rev3        |                                |
+| 5          | Power Source          | Solar power             | Hybrid                    |                          | Li-ion battery                |
