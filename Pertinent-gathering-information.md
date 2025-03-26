@@ -43,7 +43,6 @@
 
 - Lightweight battery systems
 - Energy-efficient motors
-- Regenerative grip mechanisms
 - Potential for hybrid power sources
 
 ## Performance Metrics
