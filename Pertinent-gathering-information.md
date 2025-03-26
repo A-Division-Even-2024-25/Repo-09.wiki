@@ -1,6 +1,11 @@
 # Technical Requirements
 ## Locomotion Mechanisms
-### 1. Grip Systems
+1. Grip Systems
  - Mechanical grippers with high-friction materials 
  - Adaptive grip technology that can handle different rope diameters and materials
  - Ability to maintain consistent grip during movement 
+2.⁠ ⁠*Locomotion Methods*
+   - Sequential gripping (alternating grip points)
+   - Rotary wheel-based climbing
+   - Biomimetic designs inspired by climbing animals
+   - Potential for multiple locomotion strategies depending on rope characteristic
