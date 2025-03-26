@@ -13,7 +13,7 @@
 
 ## Environmental Considerations 
 
-•⁠  ⁠Rope material variations
-•⁠  ⁠Rope diameter range
-•⁠  ⁠Rope surface conditions 
-•⁠  ⁠Potential climbing angles 
+ - Rope material variations
+ - Rope diameter range
+ - ⁠Rope surface conditions 
+ - ⁠Potential climbing angles 
