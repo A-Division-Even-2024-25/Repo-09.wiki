@@ -17,3 +17,11 @@
  - Rope diameter range
  - ⁠Rope surface conditions 
  - ⁠Potential climbing angles 
+
+## Mechanical Design Parameters 
+
+- Lightweight construction materials
+- Robust motor selection
+- High-torque actuators
+- Compact form factor
+- Modular design for adaptability
