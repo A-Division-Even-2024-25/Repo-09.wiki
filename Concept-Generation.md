@@ -6,7 +6,7 @@
 |3|multiple modes|forward , backward|
 |4|manual mode|user to shift its motion|
 |5|Ability to stop and remain stable|gimble and voltage regulator|
-|6|forward and backward moment|locomotory mechanism|
+|6|forward and backward moment|locomotion|
 |7|speed control|high speed or low speed|
 |8|obstacle detection|IR sensors|
 |9|fall prevention|gimble|
