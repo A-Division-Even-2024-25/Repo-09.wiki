@@ -9,21 +9,21 @@
 ## Activity 3 : Interaction Details
 
 ### Moving System Interaction
-|                | Gimbal System | Control Unit |
+| Moving System| Gimbal System | Control Unit |
 |--------------|---------------|--------------|
 | **Spatial**  | Yes           | No           |
 | **Data**     | Yes           | Yes          |
 | **Material** | No            | No           |
 
 ### Gimbal System Interaction
-|                | Moving System | Control Unit |
+| Gimbal System| Moving System | Control Unit |
 |--------------|---------------|--------------|
 | **Spatial**  | Yes           | No           |
 | **Data**     | Yes           | Yes          |
 | **Material** | No            | No           |
 
 ### Control Unit Interaction
-|                | Moving System | Gimbal System |
+|Control unit |Moving System | Gimbal System |
 |--------------|---------------|---------------|
 | **Spatial**  | No            | No            |
 | **Data**     | Yes           | Yes           |
