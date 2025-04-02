@@ -6,7 +6,7 @@
 | 2       | Gimbal System  |
 | 3       | Control Unit   |
 
-## Activity 3 : Interaction Details
+## Interaction Details
 
 ### Moving System Interaction
 | Moving System| Gimbal System | Control Unit |
