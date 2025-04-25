@@ -11,20 +11,20 @@
 ### Moving System Interaction
 |Moving System|Gimbal System|Control Unit|
 |-------------|-------------|------------|
-| **Spatial| Yes|No|
-| **Data|Yes|Yes|
-| **Material|No|No|
+|Spatial| Yes|No|
+|Data|Yes|Yes|
+|Material|No|No|
 
 ### Gimbal System Interaction
 |Gimbal System|Moving System|Control Unit|
 |--------------|---------------|--------------|
-| **Spatial|Yes|No|
-| **Data|Yes|Yes|
-| **Material|No|No|
+|Spatial|Yes|No|
+|Data|Yes|Yes|
+|Material|No|No|
 
 ### Control Unit Interaction
 |Control unit|Moving System|Gimbal System|
 |------------|-------------|-------------|
-| ##Spatial|No|No|
-| ##Data|Yes|Yes|
-| ##Material|No|No|           
+|Spatial|No|No|
+|Data|Yes|Yes|
+|Material|No|No|           
