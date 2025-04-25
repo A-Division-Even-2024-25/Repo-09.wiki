@@ -25,6 +25,6 @@
 ### Control Unit Interaction
 |Control unit|Moving System|Gimbal System|
 |------------|-------------|-------------|
-| **Spatial|No|No|
-| **Data|Yes|Yes|
-| **Material|No|No|           
+| ##Spatial|No|No|
+| ##Data|Yes|Yes|
+| ##Material|No|No|           
